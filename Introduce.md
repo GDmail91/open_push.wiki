@@ -17,5 +17,6 @@ Android Push Server & MQTT: [http://www.slideshare.net/ultrasonic/android-push-s
 MQTT - MQ Telemetry Transport for Message Queueing: [http://www.slideshare.net/PeterREgli/mq-telemetry-transport](http://www.slideshare.net/PeterREgli/mq-telemetry-transport)
 MQTT & IoT protocols comparison: [http://www.slideshare.net/paolopat/mqtt-iot-protocols-comparison](http://www.slideshare.net/paolopat/mqtt-iot-protocols-comparison)
 
+## Contact
 If you want join us please be contact. 
-[GDmail91@gmail.com](GDmail91@gmail.com)
+GDmail91@gmail.com
