@@ -2,9 +2,9 @@ Welcome to the open_push wiki!
 
 ## This is first version of Open Push(OP) project.
 
-Open Push(OP) is Open Source project. this is made for web app (Such as Azure Web service). It can be help build up push server to who don't know what is server.
+Open Push(OP) is Open Source project. This is made for web app (Such as Azure Web service). It can be help build up push server to who don't know what is server.
 
-OP consist 1 MQTT broker, 1 admin server, 1 SQL db.
+OP consist 1 MQTT broker, 1 admin server, 1 NoSQL db.
 But it will be separate soon.
 Because OP can scale up with loadbalancer, docker etc..
 
